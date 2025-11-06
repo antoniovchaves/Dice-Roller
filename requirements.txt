@@ -1,0 +1,7 @@
+# Core UI (Streamlit app) and image utilities
+streamlit>=1.33
+pillow>=10.0
+numpy>=1.25
+
+# Optional: uncomment if you plan to plot charts in the UI
+# matplotlib>=3.8
